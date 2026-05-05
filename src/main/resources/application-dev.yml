@@ -1,0 +1,7 @@
+spring:
+  ai:
+    mcp:
+      client:
+        stdio:
+          # 开发环境额外启用 everything MCP 服务
+          servers-configuration: classpath:mcp-servers-dev.json
