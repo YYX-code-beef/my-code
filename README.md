@@ -4,7 +4,7 @@
 ## 项目介绍
 
 这是一套以 **AI 开发实战** 为核心的项目教程，将通过开发 **AI 恋爱大师应用 + 拥有自主规划能力的超级智能体**.
-![](https://pic.yupi.icu/1/8052592c-97ce-4568-b82e-6153924a053c.png)
+![](https://raw.githubusercontent.com/YYX-code-beef/images/main/project-demo.png)
 
 `AI 恋爱大师应用` 可以依赖 AI 大模型解决用户的情感问题，支持多轮对话、基于自定义知识库进行问答、自主调用工具和 MCP 服务完成任务，比如调用地图服务获取附近地点并制定约会计划。
 
